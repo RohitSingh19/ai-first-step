@@ -1,0 +1,17 @@
+.env
+ai-venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+dist/
+build/
+*.egg-info/
+chroma_db/
+rag-pipeline/chroma_db/
+*.log

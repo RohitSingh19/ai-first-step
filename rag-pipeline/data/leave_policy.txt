@@ -1,0 +1,44 @@
+# data/leave_policy.txt — 
+EMPLOYEE LEAVE POLICY — v1.0
+Effective Date: Apr 1, 2026
+
+ANNUAL LEAVE
+All full-time employees are entitled to 24 days of paid annual leave per calendar year.
+Part-time employees receive leave on a pro-rata basis calculated from their contracted hours.
+Leave accrues at 2 days per month from the date of joining.
+Unused annual leave up to a maximum of 10 days may be carried forward to the next calendar year.
+Carried-forward leave must be used by March 31 of the following year or it lapses.
+
+APPLYING FOR ANNUAL LEAVE
+Submit leave requests via the HR portal at least 5 working days in advance for leaves up to 3 days.
+For leaves exceeding 3 days, submit at least 15 working days in advance.
+Approval is subject to team availability and manager discretion.
+Emergency leave requests may be submitted retrospectively within 2 working days.
+
+SICK LEAVE
+All employees are entitled to 12 days of paid sick leave per calendar year.
+A medical certificate is required for sick leave exceeding 2 consecutive days.
+Sick leave cannot be carried forward and does not encash at the end of the year.
+Sick leave taken immediately before or after a public holiday requires a medical certificate.
+
+MATERNITY AND PATERNITY LEAVE
+Female employees are entitled to 26 weeks of paid maternity leave after completing 12 months of service.
+Employees with less than 12 months of service are entitled to 12 weeks of maternity leave.
+Maternity leave application must be submitted at least 8 weeks before the expected delivery date.
+Paternity leave: 10 working days of paid leave, to be taken within 3 months of the child's birth.
+Adoption leave follows the same policy as maternity leave for the primary caregiver.
+
+UNPAID LEAVE
+Employees may apply for unpaid leave for personal reasons subject to manager and HR approval.
+Unpaid leave longer than 30 days requires approval from the HR Director.
+Benefits and accruals are paused during unpaid leave periods exceeding 30 days.
+
+PUBLIC HOLIDAYS
+The company observes all national public holidays as declared by the government.
+Employees required to work on public holidays will receive compensatory leave or 1.5x pay as applicable.
+A list of public holidays is published on the HR portal at the start of each calendar year.
+
+LEAVE ENCASHMENT
+Unused annual leave beyond the 10-day carry-forward limit is encashed at basic salary rate.
+Leave encashment is processed in the December payroll cycle.
+Employees who resign will have remaining leave encashed in their full and final settlement.
